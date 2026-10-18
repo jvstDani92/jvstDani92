@@ -1,6 +1,6 @@
 # Hi there 👋, I'm Daniel Radomirov
 
-Senior Backend Engineer with over 6 years of experience working with technologies like C#, Java, JavaScript, Kotlin and Python specialized in clean architecture, event-driven systems, and performance optimization working in companies like Hiberus, Avia and Tecnyconta designing payment systems processing over €1M in transactions, developing a route optimization engine reducing distance and fuel consumption, building a real-time collaboration backend for a fuel pump queueing system improving the estimated time of arrival, and performing large-scale migrations from Java to Kotlin.
+Senior Backend Engineer with over 7 years of experience working with technologies like C#, Java, JavaScript, Kotlin and Python specialized in clean architecture, event-driven systems, and performance optimization working in companies like Hiberus, Avia and Tecnyconta designing payment systems processing over €10M in transactions, developing a route optimization engine reducing distance and fuel consumption, building a real-time collaboration backend for a fuel pump queueing system improving the estimated time of arrival, and performing large-scale migrations from Java to Kotlin.
 
 ## 🚀 About Me
 - 🔭 I'm currently working at **Hiberus** as a developer
